@@ -1,0 +1,28 @@
+# Local environment files
+.env
+.env.local
+*.local
+
+# Logs and run history
+logs/
+*.log
+run-history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Authentication artifacts
+.codex-auth
+.gemini-auth
+.opencode-auth
+
+# Temporary files
+tmp/
+*.tmp

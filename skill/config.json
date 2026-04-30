@@ -1,0 +1,36 @@
+{
+  "reviewers": [
+    {
+      "family": "openai",
+      "command": "codex",
+      "model": "gpt-5.4",
+      "subscription": "ChatGPT Plus",
+      "notes": "Use the highest reasoning tier your plan exposes. The Codex CLI usually picks a sensible default."
+    },
+    {
+      "family": "google",
+      "command": "gemini",
+      "model": "gemini-3.1-pro",
+      "subscription": "Google AI Pro",
+      "notes": "Gemini 3.1 Pro Preview at the time of writing. Swap to the GA release when available."
+    },
+    {
+      "family": "open-weight",
+      "command": "opencode",
+      "model": "kimi-k2.6",
+      "subscription": "OpenCode Go",
+      "notes": "Default to Kimi K2.6. DeepSeek V4 Pro is the alternate when Kimi is rate-limited."
+    }
+  ],
+  "consensus_required": 3,
+  "max_revision_rounds": 3,
+  "reviewer_timeout_seconds": 120,
+  "log_run_history": true,
+  "fail_fast_on_reject": true,
+  "task_shapes": [
+    "plan",
+    "implement",
+    "major_bug",
+    "minor_bug"
+  ]
+}
